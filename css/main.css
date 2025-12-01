@@ -9,6 +9,7 @@
     text-decoration: none;
 }
 
+
 .box{
     width: 350px;
     height: 300px;
@@ -39,10 +40,7 @@
 
 .header{
     padding: 20px;
-   background-image: url(../images/rasmi.jpg);
-   background-size: cover;
-   background-repeat: repeat;
-   background-position: 10px;
+    
 }
 
 .cards{

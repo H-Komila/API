@@ -8,7 +8,7 @@ function api() {
             data.forEach(list => {
                 card.innerHTML += `
               <div class = "box">
-                 <b class ="post">${list.postId}</b><br>
+                 <b class ="post">${list.postId}</b> <br>
                  <i class ="id">${list.id}</i>
                  <h1 class ="name">${list.name}</h1>
                  <a class ="email" href="${list.email}">${list.email}</a>
